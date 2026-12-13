@@ -22,7 +22,7 @@ https://radio-streaming-bkjb4.ondigitalocean.app/am_918
 #EXTINF:-1 tvg-id="RFA.kh"tvg-logo="https://imgur.com/a/ICRT1Ra" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិ |ស្តាប់ផ្ទាល់FM 105.70MHz
 https://radio-streaming-bkjb4.ondigitalocean.app/fm_105
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2cVfK7h/Mo-INFO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MoINFO
-https://ip.pdtvhd.com/Sports/streams/moinfotv.m3u8
+https://stream.moi-tv.net/hls/MOITV/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xds5mfzX/kkkk.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TVK
 https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TVK2
@@ -34,27 +34,17 @@ http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/JnfKHgwq/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SBM New
 https://restream.pdtvhd.com/memfs/87527b47-c03d-4e5c-a61f-33e47c8a99df.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTN
-https://live.happywatch99.com/ctn/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTN
-https://live.happywatch99.com/ctnhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
+https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg" group-title="ប៉ុស្តិ៍ខ្មែរ",CNC
 https://live.happywatch99.com/cnc/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg" group-title="ប៉ុស្តិ៍ខ្មែរ",CNC
-https://ip.pdtvhd.com/Sports/streams/CNCHD.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Nj76hg2h/13-400-import.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MYTV
 https://live.happywatch99.com/mytv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Nj76hg2h/13-400-import.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MYTV
 https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
-https://live.eac-news.com/Khmer/streams/BTVHD.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
-https://live.happywatch99.com/btv/0c00b89a106bb365ec031b28fa3ae499.sdp/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
-https://ip.pdtvhd.com/Khmer/streams/BTVHD.m3u8
+https://stream.pdtvhd.com/live/streams/Btvhd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9MP1JGP6/BAYON-TV-LOGO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BayonTV
-https://live.happywatch99.com/bayon/0c00b89a106bb365ec031b28fa3ae499.sdp/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9MP1JGP6/BAYON-TV-LOGO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BayonTV
-https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8
+https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/chunklist_w54367951.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://mekongtv.net/Images/b2b.png" group-title="ប៉ុស្តិ៍ខ្មែរ",B2B Channel
 https://stream.mekongtv.net/livemp4/B2BChannel.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sXyx5nFy/5.png" group-title="ប៉ុស្តិ៍ខ្មែរ",EACNews
