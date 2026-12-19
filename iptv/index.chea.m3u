@@ -43,6 +43,8 @@ http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/YqLRBnzf/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",EBC2
 https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTyPFx1b/4.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទូរទស្សន៍​|កសិករធីវី
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online_1080p.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-logo="https://i.postimg.cc/pLyc130y/Sangkem.webp" group-title="ប៉ុស្តិ៍ខ្មែរ",Sangkem TV
 https://live.sangkemtv.com/memfs/sangkem.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/MKkR9JCD/17.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Khmer Dub
@@ -117,8 +119,6 @@ https://live-evg3.tv360.metfone.com.kh/live_hq/13_metfone_film/chunks.m3u8
 https://netlink.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Fzr77hr3/w6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",We6
 https://live.pdtvhd.com/live/streams/we6.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTyPFx1b/4.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ARDBTV
-https://ardbtv.ardb.com.kh:8443/tv-live/tv-online_1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/RVQ462wf/6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KPS99TV
 https://restream.pdtvhd.com/memfs/42e9e6bf-80b9-46c2-b59b-d6b501d82918.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2sJhzHn/Chinese-Drama.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Chinese Drama
