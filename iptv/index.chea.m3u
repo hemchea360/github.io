@@ -72,8 +72,6 @@ https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Y9wz1SP4/SEATV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SEATV
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTZ9zxtW/Tilsl-GU.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MSJ TV
-https://live.dtvhd.com/LiveApp/streams/MSJTV_hd_playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTZ9zxtW/Tilsl-GU.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DwGTZj30/NTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",NTV
 https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
