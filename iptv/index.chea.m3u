@@ -47,6 +47,10 @@ http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/YqLRBnzf/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",EBC2
 https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sgk4CRWN/unnamed-(1).png" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",Wiki TV
+https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sgk4CRWN/unnamed-(1).png" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",Wiki TV
+http://206.189.93.160:1935/live/myStream_720p/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTyPFx1b/4.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទូរទស្សន៍​|កសិករធីវី
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online_1080p.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-logo="https://i.postimg.cc/pLyc130y/Sangkem.webp" group-title="ប៉ុស្តិ៍ខ្មែរ",Sangkem TV
@@ -91,10 +95,6 @@ https://live.happywatch99.com/ppdhdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playl
 https://live.happywatch99.com/kaahdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="MekongNet.kh"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",MekongNet
 https://stream.mekongtv.net/livemp4/mekongnet.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sgk4CRWN/unnamed-(1).png" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",Wiki TV
-https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sgk4CRWN/unnamed-(1).png" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",Wiki TV
-http://206.189.93.160:1935/live/myStream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TEAKHMER"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",TEA Khmer
 https://livefta.malimarcdn.com/ftaedge00/teatv2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TEAVN"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",TEAVN
