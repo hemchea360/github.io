@@ -37,6 +37,8 @@ https://ip.pdtvhd.com/live/streams/ABCCambodia.m3u8
 https://stream.mekongtv.net/livemp4/B2BChannel.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/sXyx5nFy/5.png" group-title="ប៉ុស្តិ៍ខ្មែរ",EACNews
 https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTZ9zxtW/Tilsl-GU.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MSJ TV
+https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/ZK6MdXfZ/logo-(4).png" group-title="ប៉ុស្តិ៍ខ្មែរ",ITV HD
 https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="E-Learning.kh@SD"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",E-Learning
@@ -73,8 +75,6 @@ http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
 https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Y9wz1SP4/SEATV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SEATV
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTZ9zxtW/Tilsl-GU.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MSJ TV
-https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DwGTZj30/NTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",NTV
 https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G28Jwyyp/MOI-TV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MOITV
