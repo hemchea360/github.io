@@ -3,9 +3,9 @@
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="RFA.kh"tvg-logo="https://imgur.com/a/ICRT1Ra" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុអាស៊ីសេរី | RFA
 https://c21.radioboss.fm/hls/334/stream.m3u8
-#EXTINF:-1 tvg-id="RFA.kh"tvg-logo="https://imgur.com/a/ICRT1Ra" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិកម្ពុជា | ស្តាប់ផ្ទាល់ ​AM 918KHz
+#EXTINF:-1 tvg-id="AM918.kh"tvg-logo="https://imgur.com/Afr8Kpj" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិកម្ពុជា | ស្តាប់ផ្ទាល់ ​AM 918KHz
 https://radio-streaming-bkjb4.ondigitalocean.app/am_918
-#EXTINF:-1 tvg-id="RFA.kh"tvg-logo="https://imgur.com/a/ICRT1Ra" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិ |ស្តាប់ផ្ទាល់FM 105.70MHz
+#EXTINF:-1 tvg-id="FM105.70.kh"tvg-logo="https://imgur.com/Afr8Kpj" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិ |ស្តាប់ផ្ទាល់FM 105.70MHz
 https://radio-streaming-bkjb4.ondigitalocean.app/fm_105
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2cVfK7h/Mo-INFO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ក្រសួងព័ត៌មាន
 https://ip.pdtvhd.com/live/streams/Moinfo.m3u8
