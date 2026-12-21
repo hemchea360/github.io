@@ -57,6 +57,8 @@ https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
 http://206.189.93.160:1935/live/myStream_720p/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTyPFx1b/4.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទូរទស្សន៍​|កសិករធីវី
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online_1080p.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTyPFx1b/4.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទូរទស្សន៍​|កសិករធីវី
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-logo="https://i.postimg.cc/pLyc130y/Sangkem.webp" group-title="ប៉ុស្តិ៍ខ្មែរ",Sangkem TV
 https://live.sangkemtv.com/memfs/sangkem.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/MKkR9JCD/17.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Khmer Dub
