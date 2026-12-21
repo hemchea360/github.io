@@ -85,8 +85,6 @@ https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DwGTZj30/NTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",NTV
 https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G28Jwyyp/MOI-TV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MOITV
-http://202.62.56.22:8080/hls/MOITV.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mDjv1Krj/1.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KhmerTV
 https://livefta.malimarcdn.com/ftaedge00/khmertv2020.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DZ9F36FV/14.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SHSTV
