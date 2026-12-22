@@ -44,7 +44,7 @@ https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/vTZ9zxtW/Tilsl-GU.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/ZK6MdXfZ/logo-(4).png" group-title="ប៉ុស្តិ៍ខ្មែរ",ITV HD
-https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
+https://ip.pdtvhd.com/Khmer/streams/ITVHD.
 #EXTINF:-1 tvg-id="E-Learning.kh@SD"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",E-Learning
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/YqLRBnzf/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",EBC1
@@ -69,10 +69,6 @@ https://live.happywatch99.com/hangmeas/0c00b89a106bb365ec031b28fa3ae499.sdp/chun
 https://live.happywatch99.com/rhm/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TownTV.kh"tvg-logo="https://i.postimg.cc/2yhLkdGT/c312928b2c77-640-360.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TownTV
 http://43.252.18.195:5080/live/streams/Town_khmer_etv.playlist.m3u8
-#EXTINF:-1 tvg-id="TownTV.kh"tvg-logo="https://i.postimg.cc/2yhLkdGT/c312928b2c77-640-360.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TownTV
-https://live.happywatch99.com/townfullhdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/2yhLkdGT/c312928b2c77-640-360.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Town HD
-https://myip.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TV5
 https://live.eac-news.com/Khmer/streams/TV5HD.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTV8
