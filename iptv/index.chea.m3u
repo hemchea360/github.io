@@ -36,7 +36,7 @@ https://ip.pdtvhd.com/live/streams/cnctv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Nj76hg2h/13-400-import.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MYTV
 https://ip.pdtvhd.com/live/streams/mytv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
-https://live.happyworld89.com/bcdn_token=HS256-7B4_HQgYML0xvMgISKp5whnfMqEwEcvOeU5ZKtimSoc&expires=1798034813/live/shshdtv.m3u8
+https://legacy-live.happyworld89.com/internal/hls-relay/3c890771-7b3a-491a-8ced-7e3810cd36d9/jK83VfsgB4sv0h-QmyFD0OHAIMMGDXsGJ_Ttz_rtjeBQRRTd6RXC4tOfi0d7PFPxOjMQjNz0TazN7IjyUQro3X_Cf2IlqoISsJ4wnAJc486iU7BaLVsjMhcJh4U9-AVE5BmTU1QW1bQkDLiuDQ0ieFjjRUlfPqoH3GozNNsMUOXF6hYWL1lCkREf4NhwUZ0RV0iDUPEkfeRg0wg7n2gspUN1zwWKYPr5upllRep7xt6974T9D_TOoni9km9VtI7Iupj2QNv-IrUfNCtJT-Cu5YITRwQHnoBDljtwF9tSl3I.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9MP1JGP6/BAYON-TV-LOGO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BayonTV
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/chunklist_w54367951.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G28Jwyyp/MOI-TV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MOITV
