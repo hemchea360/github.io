@@ -16,6 +16,8 @@ https://live.information.gov.kh/live/streams/kps99tv.playlist.m3u8
 https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក២
 https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DZ9F36FV/14.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SHSTV
+https://live.happyworld89.com/bcdn_token=HS256-pfnsy8HN338P5C0nAgH5F0fp2TFlx503dsIPMY8MlKo&expires=1798035652/live/shshdtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Galaxy TV4K
 https://live.information.gov.kh/live/streams/galaxytv.playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TOWNTV
@@ -88,8 +90,6 @@ https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
 #EXTINF:-1 tvg-id="MekongNet.kh"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",MekongNet
 https://stream.mekongtv.net/livemp4/mekongnet.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DZ9F36FV/14.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SHSTV
-https://live.happyworld89.com/bcdn_token=HS256-7B4_HQgYML0xvMgISKp5whnfMqEwEcvOeU5ZKtimSoc&expires=1798034813/live/shshdtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9Qd25Zg6/13.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CHAMBER TV
 https://live.happyworld89.com/bcdn_token=HS256-P60RdeUUS4WrAWbxzdN1tObyfSNJJbMSdo5TdBQ2q_U&expires=1798034691/live/ccochdtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/1544QCDb/12.png" group-title="ប៉ុស្តិ៍ខ្មែរ",PP Digital TV
