@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="SERCTV.kh" tvg-name="SERC TV" group-title="Cambodia",SERC TV
-#EXTVLCOPT:http-referrer=https://www.information.gov.kh/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live.information.gov.kh/live/streams/serctv.playlist.m3u8
 #EXTINF:-1 tvg-id="UNNEWS"tvg-logo="https://i.imgur.com/UcAwBep.png" group-title="ប៉ុស្តិ៍ខ្មែរ",អង្គការសហប្រជាជាតិ
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="RFA.kh"tvg-logo="https://imgur.com/a/ICRT1Ra" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុអាស៊ីសេរី | RFA
