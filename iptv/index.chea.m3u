@@ -69,12 +69,6 @@ https://live.sangkemtv.com/memfs/sangkem.m3u8
 https://ip.pdtvhd.com/Khmer/streams/AGGmovie.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/L81tH6zH/unnamed.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Top Music
 https://ip.pdtvhd.com/Khmer/streams/AGGmusic.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/59CcDc6H/logo-(2).png" group-title="ប៉ុស្តិ៍ខ្មែរ",Sabay one 1
-https://live.happywatch99.com/hangmeas/0c00b89a106bb365ec031b28fa3ae499.sdp/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xdhxPCGv/logo-(3).png" group-title="ប៉ុស្តិ៍ខ្មែរ",sky one cinema 2
-https://live.happywatch99.com/rhm/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TownTV.kh"tvg-logo="https://i.postimg.cc/2yhLkdGT/c312928b2c77-640-360.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TownTV
-http://43.252.18.195:5080/live/streams/Town_khmer_etv.playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TV5
 https://live.eac-news.com/Khmer/streams/TV5HD.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTV8
@@ -87,16 +81,16 @@ https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DwGTZj30/NTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",NTV
 https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
+#EXTINF:-1 tvg-id="MekongNet.kh"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",MekongNet
+https://stream.mekongtv.net/livemp4/mekongnet.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DZ9F36FV/14.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SHSTV
-https://live.happywatch99.com/shshdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
+https://live.happyworld89.com/shshdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9Qd25Zg6/13.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CHAMBER TV
 https://live.happywatch99.com/ccochdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/1544QCDb/12.png" group-title="ប៉ុស្តិ៍ខ្មែរ",PP Digital TV
 https://live.happywatch99.com/ppdhdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/1XQTKjsZ/15.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CATV
 https://live.happywatch99.com/kaahdtv/0c00b89a106bb365ec031b28fa3ae499.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="MekongNet.kh"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",MekongNet
-https://stream.mekongtv.net/livemp4/mekongnet.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TEAKHMER"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",TEA Khmer
 https://livefta.malimarcdn.com/ftaedge00/teatv2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TEAVN"tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",TEAVN
