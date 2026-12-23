@@ -9,6 +9,8 @@ https://radio-streaming-bkjb4.ondigitalocean.app/am_918
 https://radio-streaming-bkjb4.ondigitalocean.app/fm_105
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2cVfK7h/Mo-INFO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ក្រសួងព័ត៌មាន
 https://ip.pdtvhd.com/live/streams/Moinfo.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/RVQ462wf/6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KPS99TV
+https://live.information.gov.kh/live/streams/tvk.playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xds5mfzX/kkkk.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទរទស្សន៍ជាតិកម្ពុជា |ទទក
 https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទរទស្សន៍ជាតិកម្ពុជា |ទទក២
@@ -115,8 +117,6 @@ https://live-evg3.tv360.metfone.com.kh/live_hq/13_metfone_film/chunks.m3u8
 https://netlink.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Fzr77hr3/w6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",We6
 https://live.pdtvhd.com/live/streams/we6.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/RVQ462wf/6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KPS99TV
-https://restream.pdtvhd.com/memfs/42e9e6bf-80b9-46c2-b59b-d6b501d82918.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2sJhzHn/Chinese-Drama.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Chinese Drama
 https://live.dtvhd.com/live/streams/ChineseDrama.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/wB7bnDCc/Korean-Drama.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Korean Drama
