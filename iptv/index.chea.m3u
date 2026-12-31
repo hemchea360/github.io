@@ -80,8 +80,6 @@ https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-logo="https://i.postimg.cc/pLyc130y/Sangkem.webp" group-title="ប៉ុស្តិ៍ខ្មែរ",Sangkem TV
 https://live.sangkemtv.com/memfs/sangkem.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TV5
-https://stream.mekongtv.net/live/tv5_480k.stream/chunklist_w1847966001_tkbXR2aGFzaD1fRl9RX1ZiVG5YX0JDaUNzSmtqX3BaOHdPSkluWHZ2cGJXR0gzSjdJRkVvPSZtdHZzdGFydHRpbWU9MCZtdHZlbmR0aW1lPTE3OTg3ODkxNzY=.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TV5
 https://live.eac-news.com/Khmer/streams/TV5HD.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTV8
 https://live.pdtvhd.com/hls/ctv8hdtv726.m3u8
