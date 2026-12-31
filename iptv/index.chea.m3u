@@ -3,9 +3,9 @@
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="RFA.kh"tvg-logo="https://imgur.com/a/ICRT1Ra" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុអាស៊ីសេរី | RFA
 https://c21.radioboss.fm/hls/334/stream.m3u8
-#EXTINF:-1 tvg-id="AM918.kh"tvg-logo="https://imgur.com/Afr8Kpj" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិកម្ពុជាAM918KHz
+#EXTINF:-1 tvg-id="AM918.kh"tvg-logo="https://imgur.com/Afr8Kpj" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិកម្ពុជា AM918KHz
 https://radio-streaming-bkjb4.ondigitalocean.app/am_918
-#EXTINF:-1 tvg-id="FM105.70.kh"tvg-logo="https://imgur.com/Afr8Kpj" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិកម្ពុជាFM105.70MHz
+#EXTINF:-1 tvg-id="FM105.70.kh"tvg-logo="https://imgur.com/Afr8Kpj" group-title="ប៉ុស្តិ៍ខ្មែរ",វិទ្យុជាតិកម្ពុជា FM105.70MHz
 https://radio-streaming-bkjb4.ondigitalocean.app/fm_105
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2cVfK7h/Mo-INFO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ក្រសួងព័ត៌មាន
 https://live.information.gov.kh/live/streams/mo_info_tv.playlist.m3u8
@@ -135,40 +135,6 @@ https://restream.pdtvhd.com/memfs/003aaadb-6919-4654-9982-29292642d9d8.m3u8
 https://restream.pdtvhd.com/memfs/b6ff2d09-e470-438f-b2e3-b96d1e39d7fc.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/8kjy9vZH/12.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Cartoon Network
 https://live.pdtvhd.com/live/streams/cartoonnetwork.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FHb38Cyy/2.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ZooMoo Kids
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m28NknPP/logo-(1).png" group-title="ប៉ុស្តិ៍ខ្មែរ",Cartoonito
-https://live.pdtvhd.com/live/streams/cartoonito.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/gjv3pgCs/3.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Wild Earth
-https://restream.pdtvhd.com/memfs/9d8ab217-94af-467e-9e52-cdc125b99ccd.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/C5NdJ9T0/4.png" group-title="ប៉ុស្តិ៍ខ្មែរ",NAT GEO
-https://restream.pdtvhd.com/memfs/0c075e85-d9f0-448e-b839-d2270d811f58.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/d3TP3CB3/logo-(2).png" group-title="ប៉ុស្តិ៍ខ្មែរ",LOVENATURE
-https://restream.pdtvhd.com/memfs/9e6205cb-2c2c-41ed-a7e5-831ccaade4d1.m3u8
-#EXTINF:-1 tvg-id="https://i.postimg.cc/Vvt8ZbDM/ONE.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ONE
-https://stream.pdtvhd.com/LiveApp/streams/ONEChampionship.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mgXJ3QH7/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Astro
-https://live.pdtvhd.com/live/streams/astro.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/k5qGvTwG/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",PREMIER 
-https://restream.dtvhd.com/memfs/94e924cf-f644-4f56-b5f6-fd35e0c0252c.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/YCgBHY0y/5.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",Sky Sport
-https://restream.pdtvhd.com/memfs/191b4b12-fa6b-4507-93d9-2b1dac47efc4.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/8CBGBTfs/skysportfootball.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",Skysportfootball
-https://restream.pdtvhd.com/memfs/2bcd84f9-2987-4fee-9eb8-a1b36bfee21b.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/Twpk296k/laliga.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",laliga  Sport
-https://restream.pdtvhd.com/memfs/a2e31d6c-c858-46c4-a3e1-e5bc2844bcdf.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/2SHcg5Fd/6.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",beIN Sports 1
-https://ip.pdtvhd.com/live/streams/beINSports1.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/MGL1jmsD/be-IN-SPORTS-8-PREMIUM.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",beIN SPORTS 8
-https://restream.pdtvhd.com/memfs/98e87097-8358-4fcd-af62-2c22477898e1.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/FHDsdJJX/Bei-N-Sports-Xtra.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",BeiN Sports Xtra
-https://restream.dtvhd.com/memfs/45601845-15bd-42c6-b071-4612ba2d788e.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/9MjfQJwF/TVRI-Sport.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",TVRI Sport
-https://restream.pdtvhd.com/memfs/8de6fd69-9357-4e58-9884-84cb5d835b63.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/NfLQYWCp/TSport.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",TSport 
-https://live.dtvhd.com/LiveApp/streams/tsport.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/XqThxgHf/Ty-C-Sports.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",TyC Sports 
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/X7HBDbP7/Redbull.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",Redbull 
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/R0wq0jFR/HBO.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",HBO
@@ -245,8 +211,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525-b/dwstream102/stream05/str
 https://a-cdn.klowdtv.com/live3/euronews_720p/chunks.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/8Cqvrd4m/mobile-app-icon-new.webp" group-title="ប៉ុស្តិ៍អន្តរជាតិ",TV5 Monde
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
-#EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/HsBTNpqj/png-clipart-cnbc-logo-of-nbc-television-others-miscellaneous-television-removebg-preview.png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",CNBC
-https://liveh34.vtvprime.vn/hls/CNBC/03.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/Bvtbp8bz/images-(1).png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",France 24
 https://live-evg8.tv360.metfone.com.kh/manifest/France24-sd/playlist_480p1p1.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://i.postimg.cc/Bvtbp8bz/images-(1).png" group-title="ប៉ុស្តិ៍អន្តរជាតិ",France 24
