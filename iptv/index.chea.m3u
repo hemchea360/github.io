@@ -21,6 +21,8 @@ https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
 https://kh.live.pdtvhd.com/memfs/247138db-56d1-4a1d-a080-6280f2ef728a.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",រស្មីហង្សមាស
 https://kh.live.pdtvhd.com/memfs/143f73f5-7b61-42a0-9f23-b85f4a73ee42.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",Sastra Film
+https://ip.pdtvhd.com/live/streams/SastraFilm.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DZ9F36FV/14.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SHSTV
 https://live.happyworld89.com/bcdn_token=HS256-pfnsy8HN338P5C0nAgH5F0fp2TFlx503dsIPMY8MlKo&expires=1798035652/live/shshdtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Galaxy TV4K
