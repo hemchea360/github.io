@@ -43,6 +43,8 @@ https://restream.pdtvhd.com/memfs/87527b47-c03d-4e5c-a61f-33e47c8a99df.m3u8
 https://stream.pdtvhd.com/live/streams/ctntv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg" group-title="ប៉ុស្តិ៍ខ្មែរ",CNC
 https://stream.pdtvhd.com/live/streams/cnctv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg" group-title="ប៉ុស្តិ៍ខ្មែរ",CNC
+https://ip.pdtvhd.com/live/streams/cnctv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Nj76hg2h/13-400-import.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MYTV
 https://stream.pdtvhd.com/live/streams/mytv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
