@@ -11,8 +11,10 @@ https://radio-streaming-bkjb4.ondigitalocean.app/fm_105
 https://live.information.gov.kh/live/streams/mo_info_tv.playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/m2cVfK7h/Mo-INFO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ក្រសួងព័ត៌មាន
 https://ip.pdtvhd.com/live/streams/Moinfo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/RVQ462wf/6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KPS99TV
-https://live.information.gov.kh/live/streams/kps99tv.playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/6QqYthbL/unnamed.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Fresh News
+https://web-streaming.freshnewsasia.com/live/ngrp:myStream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/6QqYthbL/unnamed.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Fresh News
+http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xds5mfzX/kkkk.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក | TVK
 https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក២| TVK2
@@ -23,22 +25,12 @@ https://kh.live.pdtvhd.com/memfs/247138db-56d1-4a1d-a080-6280f2ef728a.m3u8
 https://kh.live.pdtvhd.com/memfs/143f73f5-7b61-42a0-9f23-b85f4a73ee42.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",Sastra Film
 https://ip.pdtvhd.com/live/streams/SastraFilm.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
+https://live.pdtvhd.com/hls/btvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9MP1JGP6/BAYON-TV-LOGO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BayonTV
+https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/chunklist_w54367951.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/1z4f9Wxr/18.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TVB
 https://ip.pdtvhd.com/live/streams/tvbhd.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/SNnJcTTP/8.png" group-title="ប៉ុស្តិ៍ខ្មែរ",A24
-https://live-evg3.tv360.metfone.com.kh/live_hq/13_metfone_film/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Galaxy TV4K
-https://live.information.gov.kh/live/streams/galaxytv.playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TOWN
-https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="ប៉ុស្តិ៍ខ្មែរ",អប្សារា
-https://live.ams.com.kh/app/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/6QqYthbL/unnamed.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Fresh News
-https://web-streaming.freshnewsasia.com/live/ngrp:myStream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/6QqYthbL/unnamed.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Fresh News
-http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/JnfKHgwq/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SBM New
-https://restream.pdtvhd.com/memfs/87527b47-c03d-4e5c-a61f-33e47c8a99df.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTN
 https://stream.pdtvhd.com/live/streams/ctntv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg" group-title="ប៉ុស្តិ៍ខ្មែរ",CNC
@@ -47,10 +39,18 @@ https://stream.pdtvhd.com/live/streams/cnctv.m3u8
 https://ip.pdtvhd.com/live/streams/cnctv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Nj76hg2h/13-400-import.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MYTV
 https://stream.pdtvhd.com/live/streams/mytv.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BTV
-https://live.pdtvhd.com/hls/btvhd.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9MP1JGP6/BAYON-TV-LOGO.png" group-title="ប៉ុស្តិ៍ខ្មែរ",BayonTV
-https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/chunklist_w54367951.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/SNnJcTTP/8.png" group-title="ប៉ុស្តិ៍ខ្មែរ",A24
+https://live-evg3.tv360.metfone.com.kh/live_hq/13_metfone_film/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/RVQ462wf/6.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KPS99TV
+https://live.information.gov.kh/live/streams/kps99tv.playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Galaxy TV4K
+https://live.information.gov.kh/live/streams/galaxytv.playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",TOWN
+https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="ប៉ុស្តិ៍ខ្មែរ",អប្សារា
+https://live.ams.com.kh/app/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/JnfKHgwq/New-Project.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SBM New
+https://restream.pdtvhd.com/memfs/87527b47-c03d-4e5c-a61f-33e47c8a99df.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G28Jwyyp/MOI-TV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",MOITV
 https://stream.moi-tv.net/hls/MOITV/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/mDjv1Krj/1.png" group-title="ប៉ុស្តិ៍ខ្មែរ",KhmerTV
