@@ -17,6 +17,8 @@ https://live.information.gov.kh/live/streams/kps99tv.playlist.m3u8
 https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក២
 https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",រស្មីហង្សមាស
+https://live.pdtvhd.com/hls/BEINSPORT.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/DZ9F36FV/14.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SHSTV
 https://live.happyworld89.com/bcdn_token=HS256-pfnsy8HN338P5C0nAgH5F0fp2TFlx503dsIPMY8MlKo&expires=1798035652/live/shshdtv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",Galaxy TV4K
