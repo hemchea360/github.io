@@ -17,8 +17,6 @@ https://web-streaming.freshnewsasia.com/live/ngrp:myStream_all/playlist.m3u8
 http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xds5mfzX/kkkk.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក | TVK
 https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xds5mfzX/kkkk.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក | TVK
-https://stream.mekongtv.net/live/tvk_480k.stream/chunklist_w1293235952_tkbXR2aGFzaD1yc05MYlpfVUNpVXI1anY1V3RhanNTYlowQU85QWtldWhtc19GM3h2WTg0PSZtdHZzdGFydHRpbWU9MCZtdHZlbmR0aW1lPTE3OTg3ODg2Njk=.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="ប៉ុស្តិ៍ខ្មែរ",ទទក២| TVK2
 https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ប៉ុស្តិ៍ខ្មែរ",ហង្សមាស
