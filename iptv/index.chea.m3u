@@ -84,8 +84,6 @@ https://stream.mekongtv.net/live/tv5_480k.stream/chunklist_w565347542_tkbXR2aGFz
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTV8
 https://live.pdtvhd.com/hls/ctv8hdtv726.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/SQCbRw14/CTV9-logo.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTV9
-http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/SQCbRw14/CTV9-logo.png" group-title="ប៉ុស្តិ៍ខ្មែរ",CTV9
 https://stream.mekongtv.net/live/ctv9hd.stream/chunklist_w759749399_tkbXR2aGFzaD1udFVvMWZ6cm40UDY2WUJOeXBzWXFuNFgxZkUzUmNrSEVJSXRVRGFPMkljPSZtdHZzdGFydHRpbWU9MCZtdHZlbmR0aW1lPTE3OTg4NDI5MTQ=.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/Y9wz1SP4/SEATV.png" group-title="ប៉ុស្តិ៍ខ្មែរ",SEATV
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
